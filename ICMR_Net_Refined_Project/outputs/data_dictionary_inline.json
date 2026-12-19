@@ -1,0 +1,41 @@
+{
+  "rt.csv": {
+    "folder_id": "Participant identifier (int). Grouping key only -- never a model feature.",
+    "task": "LD = lexical-decision (ongoing task); PM = embedded prospective-memory probe.",
+    "interrupt": "Between-subjects interruption condition: rest, tiktok, youtube, twitter (assigned before the session -- known in advance, hence usable as a pre-interruption feature).",
+    "measure": "train (practice) / pre (before interruption) / post (after interruption).",
+    "stimulus": "Trial stimulus text.",
+    "success": "Whether a valid response was registered.",
+    "correct": "Whether the response was accurate.",
+    "rt": "Reaction time, seconds (small amount missing on omitted trials)."
+  },
+  "acc.csv": {
+    "folder_id": "Participant id.",
+    "task": "LD/PM.",
+    "interrupt": "Condition.",
+    "measure": "pre/post.",
+    "accuracy": "Proportion correct, aggregated per participant."
+  },
+  "q.csv": {
+    "folder_id": "Participant id.",
+    "interrupt": "Condition.",
+    "SUQ": "Smartphone Usage Questionnaire (trait; PRE-SAFE).",
+    "BSMARS": "Bergen Social Media Addiction Scale (trait; PRE-SAFE).",
+    "META_CC": "MCQ-30 Cognitive Confidence (trait; PRE-SAFE).",
+    "META_POS": "MCQ-30 Positive beliefs about worry (trait; PRE-SAFE).",
+    "META_CSC": "MCQ-30 Cognitive Self-Consciousness (trait; PRE-SAFE).",
+    "META_NEG": "MCQ-30 Negative beliefs/uncontrollability (trait; PRE-SAFE).",
+    "META_NC": "MCQ-30 Need for Control (trait; PRE-SAFE).",
+    "ENGAGE": "Self-reported engagement DURING THE TASK BREAK -- POST-INTERRUPTION ONLY, excluded from Primary/Secondary feature sets."
+  },
+  "ddm.csv": {
+    "folder_id": "Participant id.",
+    "interrupt": "Condition.",
+    "task": "LD/PM.",
+    "measure": "pre/post.",
+    "drift": "DDM drift rate.",
+    "noise": "DDM noise.",
+    "bound": "DDM boundary separation.",
+    "nondectime": "DDM non-decision time (s)."
+  }
+}

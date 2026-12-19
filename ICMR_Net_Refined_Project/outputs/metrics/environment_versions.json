@@ -1,0 +1,16 @@
+{
+  "python": "3.11.0",
+  "numpy": "2.4.6",
+  "pandas": "3.0.5",
+  "scikit_learn": "1.9.0",
+  "scipy": "1.17.1",
+  "statsmodels": "0.15.0",
+  "xgboost": "3.2.0",
+  "shap": null,
+  "torch": "2.16.0+cpu",
+  "seed": 42,
+  "optional_imports": {
+    "xgboost": true,
+    "shap": false
+  }
+}

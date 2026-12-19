@@ -1,0 +1,15 @@
+column,type,description
+participant_id,string/int,Matches existing folder_id-style key.
+trial_id,string/int,One row per interruptible-task trial.
+task_completion_state,"categorical {completed, interrupted, uninterrupted_unfinished}",Manipulated completion-state factor.
+task_importance,"categorical {low, high}",Manipulated.
+task_difficulty,"categorical {easy, hard}",Manipulated.
+interruption_duration_s,float,Seconds; 0 if not interrupted.
+delay_before_opportunity_s,float,Seconds between interruption end and resumption opportunity/recall test.
+resumption_opportunity_offered,bool,Whether a chance to resume was given.
+resumed,bool/NA,Whether participant resumed (NA if no opportunity). Feeds resumption_prob.
+time_to_resumption_s,float/NA,Latency to resumption; NA if censored. Feeds time_to_resumption.
+censored,bool,True if time_to_resumption_s is right-censored.
+completed_after_resumption,bool/NA,Finished after resuming? Feeds completion_prob.
+free_recall_score,float,Free-recall performance (Zeigarnik measure).
+recognition_score,float,Recognition-memory performance.

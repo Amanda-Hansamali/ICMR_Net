@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "n_splits": 5,
+  "n_repeats_baselines": 20,
+  "n_repeats_icmr_net": 8,
+  "split_interval_note": "2.5th-97.5th percentiles across repeated grouped-CV splits; a split-sensitivity interval, NOT a population confidence interval.",
+  "python": "3.11.0",
+  "numpy": "2.4.6",
+  "pandas": "3.0.5",
+  "scikit_learn": "1.9.0",
+  "scipy": "1.17.1",
+  "statsmodels": "0.15.0",
+  "xgboost": "3.2.0",
+  "shap": null,
+  "torch": "2.16.0+cpu",
+  "optional_imports": {
+    "xgboost": true,
+    "shap": false
+  },
+  "data_source_doi": "10.18419/DARUS-3327",
+  "data_licence": "CC BY 4.0",
+  "n_modelled_participants": 60
+}

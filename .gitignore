@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data - don't upload raw participant data
+data/*.csv
+
+# Generated model files
+outputs/models/
+*.pt
+*.pth
+*.pkl
+
+# Environment
+.env
